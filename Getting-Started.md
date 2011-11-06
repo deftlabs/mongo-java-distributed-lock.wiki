@@ -1,6 +1,6 @@
 This is the quick-and-dirty guide to adding mongo-java-distributed-lock to your application. By default, the library uses the database "mongo-distributed-lock" and the collections, "locks" and "lockHistory" - see the [configuration](Configuration) doc for more information.
 
-## usage
+## Usage
 
 To obtain the lock service, you call:
 
