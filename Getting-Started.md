@@ -1,0 +1,34 @@
+This is the quick-and-dirty guide to adding mongo-java-distributed-lock to your application. By default, the library uses the database "mongo-distributed-lock" and the collections, "locks" and "lockHistory" - see the [configuration](Configuration) doc for more information.
+
+## Standalone
+
++ [Download](https://github.com/deftlabs/mongo-java-distributed-lock/downloads) the latest version of the library
+
++ Add the library to your [CLASSPATH](http://en.wikipedia.org/wiki/Classpath_&#40;Java&#41;)
+
+## Maven
+
+```
+<dependency>
+    <groupId>com.deftlabs</groupId>
+    <artifactId>mongo-java-distributed-lock</artifactId>
+    <version>0.1.0</version>
+</dependency>
+```
+## Ivy
+
+```
+<dependency org="com.deftlabs" name="mongo-java-distributed-lock" rev="0.1.0">
+    <artifact name="mongo-java-distributed-lock" type="jar" />
+</dependency>
+```
+## Buildr
+
+```
+'com.deftlabs:mongo-java-distributed-lock:jar:0.1.0'
+```
+## Grape
+
+@Grapes( 
+@Grab(group='com.deftlabs', module='mongo-java-distributed-lock', version='0.1.0') 
+)
