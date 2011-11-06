@@ -23,6 +23,14 @@ try {
 }
 ```
 
+## Contracts
+
+There are contracts for the DistributedLockSvc and the DistributedLock objects.
+
++ DistributedLockSvc - You must call shutdown() when your process/application exits.
+
++ DistributedLock - You must call distributedLockSvc.destroy(distributedLock) when your application exits or if you wish to destroy the lock.
+
 ## Standalone
 
 + [Download](https://github.com/deftlabs/mongo-java-distributed-lock/downloads) the latest version of the library
