@@ -17,7 +17,7 @@ Once you have the global lock service, you can create/access locks using:
 Lock lock = lockSvc.create("com.deftlabs.mongo.testLock");
 try {
     lock.lock();
-
+    // Do something that requires a distributed lock
 } finally { 
     lock.unlock();
 }
