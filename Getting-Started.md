@@ -29,6 +29,8 @@ This is the quick-and-dirty guide to adding mongo-java-distributed-lock to your 
 ```
 ## Grape
 
+```
 @Grapes( 
 @Grab(group='com.deftlabs', module='mongo-java-distributed-lock', version='0.1.0') 
 )
+```
