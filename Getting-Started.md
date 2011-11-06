@@ -1,12 +1,33 @@
 This is the quick-and-dirty guide to adding mongo-java-distributed-lock to your application. By default, the library uses the database "mongo-distributed-lock" and the collections, "locks" and "lockHistory" - see the [configuration](Configuration) doc for more information.
 
+## usage
+
+To obtain the lock service, you call:
+
+```
+DistributedLockSvcFactory lockSvcFactory
+= new DistributedLockSvcFactory(new DistributedLockSvcOptions("mongodb://127.0.0.1:27017"));
+
+DistributedLockSvc lockSvc = lockSvcFactory.getLockSvc();
+```
+Once you have the global lock service, you can create/access locks using:
+
+```
+// Make sure your lock names do not conflict with others.
+Lock lock = lockSvc.create("com.deftlabs.mongo.testLock");
+try {
+    lock.lock();
+
+} finally { 
+    lock.unlock();
+}
+```
+
 ## Standalone
 
 + [Download](https://github.com/deftlabs/mongo-java-distributed-lock/downloads) the latest version of the library
 
 + Add the library to your [CLASSPATH](http://en.wikipedia.org/wiki/Classpath_&#40;Java&#41;)
-
-+ TODO: Document creating and destroying the service.
 
 ## Maven
 
