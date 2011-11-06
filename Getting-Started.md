@@ -6,6 +6,8 @@ This is the quick-and-dirty guide to adding mongo-java-distributed-lock to your 
 
 + Add the library to your [CLASSPATH](http://en.wikipedia.org/wiki/Classpath_&#40;Java&#41;)
 
++ TODO: Document creating and destroying the service.
+
 ## Maven
 
 ```
