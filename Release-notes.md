@@ -1,3 +1,7 @@
+## mongo-java-distributed-lock 0.1.3 (May 1, 2012)
+
+* Fixed another critical bug that allowed multiple processes to acquire the distributed lock
+
 ## mongo-java-distributed-lock 0.1.2 (May 1, 2012)
 
 * Fixed a critical bug that allowed multiple processes to acquire the distributed lock
