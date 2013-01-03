@@ -33,7 +33,7 @@ There are contracts for the DistributedLockSvc and the DistributedLock objects.
 
 ## Standalone
 
-+ [Download](https://github.com/deftlabs/mongo-java-distributed-lock/downloads) the latest version of the library
++ Clone the git repository and type: "ant jar" - the jar file is in build/dist
 
 + Add the library to your [CLASSPATH](http://en.wikipedia.org/wiki/Classpath_&#40;Java&#41;)
 
@@ -43,25 +43,25 @@ There are contracts for the DistributedLockSvc and the DistributedLock objects.
 <dependency>
     <groupId>com.deftlabs</groupId>
     <artifactId>mongo-java-distributed-lock</artifactId>
-    <version>0.1.3</version>
+    <version>0.1.4</version>
 </dependency>
 ```
 ## Ivy
 
 ```
-<dependency org="com.deftlabs" name="mongo-java-distributed-lock" rev="0.1.3">
+<dependency org="com.deftlabs" name="mongo-java-distributed-lock" rev="0.1.4">
     <artifact name="mongo-java-distributed-lock" type="jar" />
 </dependency>
 ```
 ## Buildr
 
 ```
-'com.deftlabs:mongo-java-distributed-lock:jar:0.1.3'
+'com.deftlabs:mongo-java-distributed-lock:jar:0.1.4'
 ```
 ## Grape
 
 ```
 @Grapes( 
-@Grab(group='com.deftlabs', module='mongo-java-distributed-lock', version='0.1.3') 
+@Grab(group='com.deftlabs', module='mongo-java-distributed-lock', version='0.1.4') 
 )
 ```
