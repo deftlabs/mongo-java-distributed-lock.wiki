@@ -1,11 +1,6 @@
-
-### mongo-java-distributed-lock 0.1.5 (January 3, 2013)
+### mongo-java-distributed-lock 0.1.4 (January 3, 2013)
 
 * Made variable volatile and added Java Logging support
-
-### mongo-java-distributed-lock 0.1.4 (December 1, 2012)
-
-* Fixed find and modify call
 
 ### mongo-java-distributed-lock 0.1.3 (May 1, 2012)
 
