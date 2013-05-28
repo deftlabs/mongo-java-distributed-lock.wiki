@@ -1,3 +1,7 @@
+### mongo-java-distributed-lock 0.1.5 (May 28, 2013)
+
+* Changed the shutdown behavior so that monitor threads are interrupted when stopped
+
 ### mongo-java-distributed-lock 0.1.4 (January 3, 2013)
 
 * Made variable volatile and added Java Logging support
