@@ -43,25 +43,25 @@ There are contracts for the DistributedLockSvc and the DistributedLock objects.
 <dependency>
     <groupId>com.deftlabs</groupId>
     <artifactId>mongo-java-distributed-lock</artifactId>
-    <version>0.1.4</version>
+    <version>0.1.5</version>
 </dependency>
 ```
 ## Ivy
 
 ```
-<dependency org="com.deftlabs" name="mongo-java-distributed-lock" rev="0.1.4">
+<dependency org="com.deftlabs" name="mongo-java-distributed-lock" rev="0.1.5">
     <artifact name="mongo-java-distributed-lock" type="jar" />
 </dependency>
 ```
 ## Buildr
 
 ```
-'com.deftlabs:mongo-java-distributed-lock:jar:0.1.4'
+'com.deftlabs:mongo-java-distributed-lock:jar:0.1.5'
 ```
 ## Grape
 
 ```
 @Grapes( 
-@Grab(group='com.deftlabs', module='mongo-java-distributed-lock', version='0.1.4') 
+@Grab(group='com.deftlabs', module='mongo-java-distributed-lock', version='0.1.5') 
 )
 ```
