@@ -1,3 +1,8 @@
+### mongo-java-distributed-lock 0.1.6 (September 25, 2013)
+
+* Bug fix to clear the locks information when started/stopped
+* Monitor threads shutdown cleanup
+
 ### mongo-java-distributed-lock 0.1.5 (May 28, 2013)
 
 * Changed the shutdown behavior so that monitor threads are interrupted when stopped
