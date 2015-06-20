@@ -4,7 +4,7 @@ This is the quick-and-dirty guide to adding mongo-java-distributed-lock to your 
 
 To obtain the lock service, you call:
 
-```
+```java
 DistributedLockSvcFactory lockSvcFactory
 = new DistributedLockSvcFactory(new DistributedLockSvcOptions("mongodb://127.0.0.1:27017"));
 
@@ -12,7 +12,7 @@ DistributedLockSvc lockSvc = lockSvcFactory.getLockSvc();
 ```
 Once you have the global lock service, you can create/access locks using:
 
-```
+```java
 // Make sure your lock names do not conflict with others.
 Lock lock = lockSvc.create("com.deftlabs.mongo.testLock");
 try {
